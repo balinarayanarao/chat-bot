@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat Bot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="avatar">🤖</div>
+        <div>
+          <h1>Chat Bot</h1>
+          <p>Friendly AI chat screen</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <h2>How to use</h2>
+        <p>Type your message and press Send. The bot replies with a helpful response.</p>
+      </div>
+    </aside>
+
+    <section class="chat-panel">
+      <header class="chat-header">
+        <div>
+          <h2>Live Chat</h2>
+          <span>Ask anything</span>
+        </div>
+      </header>
+
+      <main class="chat-window" id="chatWindow">
+        <div class="message bot">Hi! I’m your chatbot. How can I help you today?</div>
+      </main>
+
+      <form class="message-form" id="chatForm">
+        <input id="userMessage" type="text" placeholder="Type a message..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
